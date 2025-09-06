@@ -1,0 +1,21 @@
+{% set color = frappe.form_dict.color or "black" %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Me Colors</title>
+    <style>
+        .rectangle {
+            width: 300px;
+            height: 150px;
+            background-color: {{ color }};
+            border: 2px solid #333;
+            margin: 50px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="rectangle"></div>
+    <p style="text-align:center;">Showing color: <strong>{{ color }}</strong></p>
+</body>
+</html>
